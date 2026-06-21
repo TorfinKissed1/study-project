@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ТЕХГАЗСНАБ МО — Доставка</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alice&family=Inter:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="sass/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="header__logo">
+          <img src="assets/images/logo.png" alt="ТЕХГАЗСНАБ" />
+        </a>
+
+        <nav class="nav">
+          <a href="index.html" class="nav__link">О нас</a>
+          <a href="#" class="nav__link">Газы</a>
+          <a href="#" class="nav__link">Жидкости</a>
+          <a href="delivery.html" class="nav__link">Доставка</a>
+        </nav>
+
+        <div class="header__actions">
+          <button class="header__search" type="button" aria-label="Поиск">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+              <path d="M21 21l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+
+          <a href="#" class="btn header__order">Заказать</a>
+
+          <button class="burger" type="button" aria-label="Меню">
+            <svg width="24" height="16" viewBox="0 0 20 14" fill="none">
+              <path d="M1 1h18M1 7h18M1 13h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <div class="container">
+          <h1 class="hero__title">
+            ТЕХГАЗСНАБ
+            <span class="hero__title-line">МО</span>
+          </h1>
+        </div>
+      </section>
+
+      <section class="products">
+        <div class="container">
+          <h2 class="products__title">Газовая продукция</h2>
+
+          <article class="product">
+            <div class="product__media">
+              <img src="assets/images/propane.png" alt="Пропан" class="product__img" />
+            </div>
+            <div class="product__info">
+              <h3 class="product__name">Пропан</h3>
+              <p class="product__text">
+                Собственное производство технических газов, газовых смесей и
+                жидких газов всех видов в баллонах различного объёма
+              </p>
+              <a href="#" class="btn product__btn">Заказать</a>
+            </div>
+          </article>
+
+          <article class="product product--helium">
+            <div class="product__media">
+              <img src="assets/images/helium.png" alt="Гелий" class="product__img" />
+            </div>
+            <div class="product__info">
+              <h3 class="product__name">Гелий</h3>
+              <a href="#" class="btn product__btn">Заказать</a>
+            </div>
+            <a href="#" class="product__arrow" aria-label="Далее">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="container foot__inner">
+        <div class="foot__news">
+          <h2 class="foot__news-title">Новости</h2>
+          <p class="foot__news-text">
+            Компания стала спонсором регионального проекта «Добрая комната».
+            Изначально поддержка заключалась в помощи с поездками
+          </p>
+        </div>
+
+        <div class="foot__brand">
+          <a href="index.html" class="foot__logo">
+            <img src="assets/images/logo.png" alt="ТЕХГАЗСНАБ" />
+          </a>
+          <div class="socials">
+            <a href="#" class="social-icon" aria-label="VK">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M13.16 17.3c-5.46 0-8.94-3.86-9.07-10.27h2.78c.09 4.7 2.23 6.66 3.86 7.07V7.03h2.66v3.96c1.57-.17 3.22-2 3.78-3.96h2.6c-.43 2.4-2.18 4.22-3.42 4.97 1.24.6 3.23 2.2 4 4.27h-2.86c-.6-1.83-2.1-3.25-4.1-3.45v3.45h-.03z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Telegram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M9.04 16.7l-.37 5.2c.53 0 .76-.23 1.04-.5l2.5-2.4 5.18 3.8c.95.52 1.63.25 1.88-.88L23.9 3.8c.31-1.4-.5-1.95-1.42-1.6L1.1 10.3c-1.37.53-1.35 1.3-.23 1.65l5.45 1.7L18.9 5.6c.6-.4 1.14-.18.7.22" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23 7.5a3 3 0 0 0-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 0 0 1 7.5C.6 9.4.6 12 .6 12s0 2.6.4 4.5A3 3 0 0 0 3.1 18.6C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 0 0 2.1-2.1c.4-1.9.4-4.5.4-4.5s0-2.6-.4-4.5zM9.75 15.5v-7l6 3.5-6 3.5z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <img src="assets/images/cylinder.png" alt="Газовый баллон" class="foot__cylinder" />
+
+        <div class="foot__contact">
+          <h2 class="foot__contact-title">Свяжитесь с нами</h2>
+          <a href="tel:+74996420404" class="foot__phone">
+            <span class="foot__phone-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M6.5 3h-2A1.5 1.5 0 0 0 3 4.6 16 16 0 0 0 19.4 21 1.5 1.5 0 0 0 21 19.5v-2a1 1 0 0 0-.82-.98l-3-.55a1 1 0 0 0-.96.33l-1 1.13a12.5 12.5 0 0 1-5.65-5.65l1.13-1a1 1 0 0 0 .33-.96l-.55-3A1 1 0 0 0 8.5 3z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            +7 (499) 642-04-04
+          </a>
+          <a href="tel:+79161945858" class="foot__phone foot__phone--plain">+7 (916) 194-58-58</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+/* ─── Шрифты ───────────────────────────────────────────────
+   Alice  — заголовки/дисплей (засечный, как в макете)
+   Inter  — основной текст
+   Подключаются через <link> Google Fonts в <head>.            */
+
+:root {
+  --font-display: "Alice", "Times New Roman", serif;
+  --font-body: "Inter", "Arial", sans-serif;
+}
